@@ -2,3 +2,4 @@
 .tessera/
 .zcode/*
 !.zcode/agents/
+.idea/
