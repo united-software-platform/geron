@@ -1,0 +1,6 @@
+[settings]
+experimental = true
+
+[tasks.init-tessera-rules]
+description = "Подключить правила tessera: минимальный состав (без formular и mattpocock-skills)"
+run = "curl -fsSL https://raw.githubusercontent.com/united-software-platform/tessera/main/scripts/install.sh | bash -s -- --components tessera --scope project --rules all --yes"

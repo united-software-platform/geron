@@ -1,0 +1,4 @@
+.agents/
+.tessera/
+.zcode/*
+!.zcode/agents/
