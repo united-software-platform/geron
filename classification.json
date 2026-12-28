@@ -1,0 +1,98 @@
+{
+  "spcf": {
+    "L1_application_domain": [
+      {
+        "id": "DOM-008",
+        "role": "primary",
+        "confidence": 0.745
+      },
+      {
+        "id": "DOM-015",
+        "role": "secondary",
+        "confidence": 0.7409
+      },
+      {
+        "id": "DOM-010",
+        "role": "secondary",
+        "confidence": 0.7397
+      },
+      {
+        "id": "DOM-014",
+        "role": "secondary",
+        "confidence": 0.7367
+      }
+    ],
+    "L2_activity_subdomain": [
+      {
+        "id": "SUB-008",
+        "role": "primary",
+        "confidence": 0.8148
+      },
+      {
+        "id": "SUB-023",
+        "role": "secondary",
+        "confidence": 0.7554
+      },
+      {
+        "id": "SUB-007",
+        "role": "secondary",
+        "confidence": 0.7536
+      },
+      {
+        "id": "SUB-029",
+        "role": "secondary",
+        "confidence": 0.7501
+      }
+    ],
+    "L3_problem_domain": [
+      {
+        "id": "PRB-009",
+        "role": "primary",
+        "confidence": 0.7737
+      },
+      {
+        "id": "PRB-014",
+        "role": "secondary",
+        "confidence": 0.739
+      },
+      {
+        "id": "PRB-010",
+        "role": "secondary",
+        "confidence": 0.7337
+      },
+      {
+        "id": "PRB-017",
+        "role": "secondary",
+        "confidence": 0.7322
+      }
+    ],
+    "L4_solution_archetype": [
+      {
+        "id": "SOL-012",
+        "role": "primary",
+        "confidence": 0.8073
+      },
+      {
+        "id": "SOL-029",
+        "role": "secondary",
+        "confidence": 0.7707
+      },
+      {
+        "id": "SOL-020",
+        "role": "secondary",
+        "confidence": 0.7705
+      },
+      {
+        "id": "SOL-026",
+        "role": "secondary",
+        "confidence": 0.7703
+      }
+    ]
+  },
+  "needs_confirmation": false,
+  "reasons": [],
+  "rationale": "Сопоставление по purpose и значимым фасетам; лучшие кандидаты уровней: Разработка программного обеспечения (DOM-008), Архитектура ПО (SUB-008), Несогласованность архитектуры (PRB-009), Инструмент архитектурного контроля (SOL-012). Пограничные уровни — объединённые метки: L1_application_domain: Разработка программного обеспечения (DOM-008) & Управление информацией (DOM-015) & Инженерия данных (DOM-010).",
+  "combined_labels": {
+    "L1_application_domain": "Разработка программного обеспечения (DOM-008) & Управление информацией (DOM-015) & Инженерия данных (DOM-010)"
+  }
+}
