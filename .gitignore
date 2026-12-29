@@ -2,5 +2,6 @@
 .tessera/
 .zcode/*
 !.zcode/agents/
+!.zcode/skills/
 !.zcode/workflows/
 .idea/
